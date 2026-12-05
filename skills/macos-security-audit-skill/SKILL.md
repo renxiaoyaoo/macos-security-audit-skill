@@ -1,5 +1,5 @@
 ---
-name: macos-security-audit
+name: macos-security-audit-skill
 description: Audit macOS login items, background services, extensions, scheduled jobs, privacy permissions, and security settings, then revoke or remove specifically authorized items. Use for macOS security and privacy reviews or cleanup of obsolete grants and startup entries.
 ---
 

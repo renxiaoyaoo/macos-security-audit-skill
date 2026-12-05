@@ -1,5 +1,5 @@
 ---
-name: macos-disk-cleanup
+name: macos-disk-cleanup-skill
 description: Diagnose low disk space on macOS, identify safe cleanup candidates, and reclaim disk space with scoped verification. Use for storage pressure, junk cleanup, oversized caches, developer artifacts, or generated media.
 ---
 
