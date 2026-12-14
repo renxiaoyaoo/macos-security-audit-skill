@@ -1,7 +1,7 @@
 # Permissions and system protections
 
 - In Privacy & Security, check enabled entries for Full Disk Access, Accessibility, Screen & System Audio Recording, Input Monitoring, Camera, Microphone, Automation (expand each controller to see its targets), Files & Folders, and Local Network as relevant. Check the exact row and switch state. Duplicate names can represent different records, and an old grant may survive uninstalling an app. If the GUI is unavailable, report which grants could not be verified.
-- If requested, also check macOS updates, FileVault, firewall, lock-screen password delay, Gatekeeper, SIP, and Sharing settings. The Privacy & Security “Remote Desktop” list is separate from the Sharing switches, including Remote Login. When appropriate, use read-only commands such as `sw_vers`, `fdesetup status`, `spctl --status`, and `csrutil status`. Treat permission errors and inaccessible entries as unknown.
+- If requested, also check macOS updates, FileVault, firewall, lock-screen password delay, Gatekeeper, SIP, and Sharing settings. The Privacy & Security “Remote Desktop” list is separate from the Sharing switches, including Remote Login. When appropriate, use read-only commands such as `sw_vers`, `fdesetup status`, `spctl --status`, `csrutil status`, and `/usr/libexec/ApplicationFirewall/socketfilterfw --getglobalstate` (plus `--getstealthmode` and `--getblockall` for the firewall detail). Treat permission errors and inaccessible entries as unknown.
 
 ## Make and verify a change
 
